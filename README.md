@@ -8,7 +8,9 @@ any source code.**
 
 ## Copyright
 
-© 2026 Pille. All rights reserved.
+Copyright (c) 2026 TeichArmband35
+
+All rights reserved
 
 The logos and graphics in this repository are protected by copyright.
 No license is granted. You may not copy, modify, distribute, or use them
